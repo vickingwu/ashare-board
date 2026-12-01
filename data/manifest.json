@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-01T20:29:07+08:00",
+ "generated": "2026-12-02T05:44:42+08:00",
  "panels": {
   "coverage": {
    "ok": true,
    "asOf": "2026-12-01",
-   "generated": "2026-12-01T09:57:10+08:00",
+   "generated": "2026-12-02T05:39:35+08:00",
    "error": null,
-   "durationSec": 0.1,
+   "durationSec": 35.6,
    "static": false
   },
   "loss": {
@@ -22,7 +22,7 @@
    "asOf": "2026-11-30",
    "generated": "2026-11-30T22:05:33+08:00",
    "error": null,
-   "durationSec": 129.7,
+   "durationSec": 135.3,
    "static": false
   },
   "erp": {
@@ -30,7 +30,7 @@
    "asOf": "2026-12-01",
    "generated": "2026-12-01T20:25:45+08:00",
    "error": null,
-   "durationSec": 12.7,
+   "durationSec": 14.3,
    "static": false
   },
   "valuation": {
@@ -38,7 +38,7 @@
    "asOf": "2026-12-01",
    "generated": "2026-12-01T20:29:07+08:00",
    "error": null,
-   "durationSec": 18.3,
+   "durationSec": 18.5,
    "static": false
   },
   "widebase": {
@@ -54,7 +54,7 @@
    "asOf": "2026-12-01",
    "generated": "2026-12-01T20:28:47+08:00",
    "error": null,
-   "durationSec": 3.7,
+   "durationSec": 4.8,
    "static": false
   },
   "swheat": {
@@ -62,7 +62,7 @@
    "asOf": "2026-12-01",
    "generated": "2026-12-01T20:28:48+08:00",
    "error": null,
-   "durationSec": 0.7,
+   "durationSec": 0.8,
    "static": false
   },
   "turnover": {
@@ -78,7 +78,7 @@
    "asOf": "2026-12-01",
    "generated": "2026-12-01T20:27:44+08:00",
    "error": null,
-   "durationSec": 58.2,
+   "durationSec": 9.6,
    "static": false
   },
   "trend": {
@@ -102,7 +102,7 @@
    "asOf": "2026-12-01",
    "generated": "2026-12-01T20:26:45+08:00",
    "error": null,
-   "durationSec": 60.3,
+   "durationSec": 61.6,
    "static": false
   },
   "fundroll": {
@@ -110,7 +110,7 @@
    "asOf": "2026-11-30",
    "generated": "2026-12-01T20:28:43+08:00",
    "error": null,
-   "durationSec": 59.8,
+   "durationSec": 61.6,
    "static": false
   },
   "investors": {
@@ -126,7 +126,7 @@
    "asOf": "2026-12-01",
    "generated": "2026-12-01T20:28:48+08:00",
    "error": null,
-   "durationSec": 0.0,
+   "durationSec": 0.1,
    "static": true
   }
  }
