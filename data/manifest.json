@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-11T02:43:04+08:00",
+ "generated": "2026-12-11T20:49:56+08:00",
  "panels": {
   "coverage": {
    "ok": true,
    "asOf": "2026-12-10",
    "generated": "2026-12-11T02:38:04+08:00",
    "error": null,
-   "durationSec": 37.4,
+   "durationSec": 0.1,
    "static": false
   },
   "loss": {
@@ -22,71 +22,71 @@
    "asOf": "2026-11-30",
    "generated": "2026-11-30T22:05:33+08:00",
    "error": null,
-   "durationSec": 132.7,
+   "durationSec": 132.3,
    "static": false
   },
   "erp": {
-   "ok": true,
+   "ok": false,
    "asOf": "2026-12-10",
    "generated": "2026-12-10T19:39:03+08:00",
-   "error": null,
-   "durationSec": 12.5,
+   "error": "PanelError: 重试 5 次仍失败 (ConnectionError: HTTPSConnectionPool(host='yield.chinabond.com.cn', port=443): Max retries exceeded with url: /cbweb-pbc-web/pbc/historyQuery?gjqx=0&qxId=ycqx&locale=cn_ZH&start",
+   "durationSec": 631.6,
    "static": false
   },
   "valuation": {
    "ok": true,
-   "asOf": "2026-12-10",
-   "generated": "2026-12-11T02:43:04+08:00",
+   "asOf": "2026-12-11",
+   "generated": "2026-12-11T20:38:24+08:00",
    "error": null,
-   "durationSec": 18.8,
+   "durationSec": 18.0,
    "static": false
   },
   "widebase": {
    "ok": true,
-   "asOf": "2026-12-10",
-   "generated": "2026-12-11T02:43:04+08:00",
+   "asOf": "2026-12-11",
+   "generated": "2026-12-11T20:38:24+08:00",
    "error": null,
    "durationSec": 0.1,
    "static": false
   },
   "indheat": {
    "ok": true,
-   "asOf": "2026-12-10",
-   "generated": "2026-12-11T02:42:44+08:00",
+   "asOf": "2026-12-11",
+   "generated": "2026-12-11T20:38:05+08:00",
    "error": null,
-   "durationSec": 4.3,
+   "durationSec": 4.9,
    "static": false
   },
   "swheat": {
    "ok": true,
-   "asOf": "2026-12-10",
-   "generated": "2026-12-11T02:42:45+08:00",
+   "asOf": "2026-12-11",
+   "generated": "2026-12-11T20:38:06+08:00",
    "error": null,
    "durationSec": 0.8,
    "static": false
   },
   "turnover": {
    "ok": true,
-   "asOf": "2026-12-10",
-   "generated": "2026-12-11T02:42:45+08:00",
+   "asOf": "2026-12-01",
+   "generated": "2026-12-11T20:38:06+08:00",
    "error": null,
-   "durationSec": 0.1,
+   "durationSec": 0.0,
    "static": false
   },
   "feargreed": {
    "ok": true,
    "asOf": "2026-12-10",
-   "generated": "2026-12-11T02:41:35+08:00",
+   "generated": "2026-12-11T20:37:00+08:00",
    "error": null,
-   "durationSec": 5.8,
+   "durationSec": 58.7,
    "static": false
   },
   "trend": {
    "ok": true,
-   "asOf": "2026-12-10",
-   "generated": "2026-12-11T02:42:45+08:00",
+   "asOf": "2026-12-11",
+   "generated": "2026-12-11T20:38:06+08:00",
    "error": null,
-   "durationSec": 0.4,
+   "durationSec": 0.3,
    "static": false
   },
   "growth": {
@@ -99,32 +99,32 @@
   },
   "factors": {
    "ok": true,
-   "asOf": "2026-12-10",
-   "generated": "2026-12-10T19:40:05+08:00",
+   "asOf": "2026-12-11",
+   "generated": "2026-12-11T20:36:01+08:00",
    "error": null,
-   "durationSec": 60.6,
+   "durationSec": 61.1,
    "static": false
   },
   "fundroll": {
    "ok": true,
-   "asOf": "2026-12-09",
-   "generated": "2026-12-10T19:48:19+08:00",
+   "asOf": "2026-12-10",
+   "generated": "2026-12-11T20:38:00+08:00",
    "error": null,
-   "durationSec": 64.2,
+   "durationSec": 60.2,
    "static": false
   },
   "investors": {
    "ok": true,
-   "asOf": "2026-12-09",
-   "generated": "2026-12-11T02:42:44+08:00",
+   "asOf": "2026-12-10",
+   "generated": "2026-12-11T20:38:05+08:00",
    "error": null,
-   "durationSec": 0.0,
+   "durationSec": 0.2,
    "static": false
   },
   "symbols": {
    "ok": true,
-   "asOf": "2026-12-10",
-   "generated": "2026-12-10T20:05:57+08:00",
+   "asOf": "2026-12-11",
+   "generated": "2026-12-11T20:38:06+08:00",
    "error": null,
    "durationSec": 0.0,
    "static": true
