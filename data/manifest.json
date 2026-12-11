@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-11T20:49:56+08:00",
+ "generated": "2026-12-12T05:17:15+08:00",
  "panels": {
   "coverage": {
    "ok": true,
-   "asOf": "2026-12-10",
-   "generated": "2026-12-11T02:38:04+08:00",
+   "asOf": "2026-12-11",
+   "generated": "2026-12-12T03:54:11+08:00",
    "error": null,
-   "durationSec": 0.1,
+   "durationSec": 33.6,
    "static": false
   },
   "loss": {
@@ -22,15 +22,15 @@
    "asOf": "2026-11-30",
    "generated": "2026-11-30T22:05:33+08:00",
    "error": null,
-   "durationSec": 132.3,
+   "durationSec": 133.2,
    "static": false
   },
   "erp": {
-   "ok": false,
-   "asOf": "2026-12-10",
-   "generated": "2026-12-10T19:39:03+08:00",
-   "error": "PanelError: 重试 5 次仍失败 (ConnectionError: HTTPSConnectionPool(host='yield.chinabond.com.cn', port=443): Max retries exceeded with url: /cbweb-pbc-web/pbc/historyQuery?gjqx=0&qxId=ycqx&locale=cn_ZH&start",
-   "durationSec": 631.6,
+   "ok": true,
+   "asOf": "2026-12-11",
+   "generated": "2026-12-12T03:56:39+08:00",
+   "error": null,
+   "durationSec": 14.3,
    "static": false
   },
   "valuation": {
@@ -38,7 +38,7 @@
    "asOf": "2026-12-11",
    "generated": "2026-12-11T20:38:24+08:00",
    "error": null,
-   "durationSec": 18.0,
+   "durationSec": 12.7,
    "static": false
   },
   "widebase": {
@@ -50,59 +50,59 @@
    "static": false
   },
   "indheat": {
-   "ok": true,
+   "ok": false,
    "asOf": "2026-12-11",
    "generated": "2026-12-11T20:38:05+08:00",
-   "error": null,
-   "durationSec": 4.9,
+   "error": "PanelError: 重试 5 次仍失败 (HTTP 504) https://www.swsresearch.com/institute-sw/api/index_analysis/index_analysis_report/?page=1&page_size=10000&index_type=%E4%B8%80%E7%BA%A7%E8%A1%8C%E4%B8%9A&start_date=20",
+   "durationSec": 331.3,
    "static": false
   },
   "swheat": {
-   "ok": true,
+   "ok": false,
    "asOf": "2026-12-11",
    "generated": "2026-12-11T20:38:06+08:00",
-   "error": null,
-   "durationSec": 0.8,
+   "error": "PanelError: 重试 5 次仍失败 (HTTP 504) https://www.swsresearch.com/institute-sw/api/index_analysis/index_analysis_report/?page=1&page_size=10000&index_type=%E4%B8%80%E7%BA%A7%E8%A1%8C%E4%B8%9A&start_date=20",
+   "durationSec": 331.3,
    "static": false
   },
   "turnover": {
-   "ok": true,
+   "ok": false,
    "asOf": "2026-12-01",
    "generated": "2026-12-11T20:38:06+08:00",
-   "error": null,
-   "durationSec": 0.0,
+   "error": "PanelError: 重试 5 次仍失败 (HTTP 504) https://www.swsresearch.com/institute-sw/api/index_publish/trend/?swindexcode=801003&period=DAY",
+   "durationSec": 331.2,
    "static": false
   },
   "feargreed": {
-   "ok": true,
+   "ok": false,
    "asOf": "2026-12-10",
    "generated": "2026-12-11T20:37:00+08:00",
-   "error": null,
-   "durationSec": 58.7,
+   "error": "PanelError: 重试 5 次仍失败 (HTTP 504) https://www.swsresearch.com/institute-sw/api/index_publish/trend/?swindexcode=801003&period=DAY",
+   "durationSec": 333.3,
    "static": false
   },
   "trend": {
-   "ok": true,
+   "ok": false,
    "asOf": "2026-12-11",
    "generated": "2026-12-11T20:38:06+08:00",
-   "error": null,
-   "durationSec": 0.3,
+   "error": "PanelError: 重试 5 次仍失败 (HTTP 504) https://www.swsresearch.com/institute-sw/api/index_analysis/index_analysis_report/?page=1&page_size=10000&index_type=%E4%B8%80%E7%BA%A7%E8%A1%8C%E4%B8%9A&start_date=20",
+   "durationSec": 331.4,
    "static": false
   },
   "growth": {
-   "ok": true,
+   "ok": false,
    "asOf": "2026-11-30",
    "generated": "2026-12-09T16:06:14+08:00",
-   "error": null,
-   "durationSec": 0.0,
+   "error": "PanelError: 重试 5 次仍失败 (HTTP 504) https://www.swsresearch.com/institute-sw/api/index_publish/trend/?swindexcode=801003&period=DAY",
+   "durationSec": 331.2,
    "static": false
   },
   "factors": {
    "ok": true,
    "asOf": "2026-12-11",
-   "generated": "2026-12-11T20:36:01+08:00",
+   "generated": "2026-12-12T03:57:37+08:00",
    "error": null,
-   "durationSec": 61.1,
+   "durationSec": 58.3,
    "static": false
   },
   "fundroll": {
@@ -110,15 +110,15 @@
    "asOf": "2026-12-10",
    "generated": "2026-12-11T20:38:00+08:00",
    "error": null,
-   "durationSec": 60.2,
+   "durationSec": 61.1,
    "static": false
   },
   "investors": {
-   "ok": true,
+   "ok": false,
    "asOf": "2026-12-10",
    "generated": "2026-12-11T20:38:05+08:00",
-   "error": null,
-   "durationSec": 0.2,
+   "error": "PanelError: 重试 5 次仍失败 (HTTP 504) https://www.swsresearch.com/institute-sw/api/index_publish/trend/?swindexcode=801003&period=DAY",
+   "durationSec": 331.2,
    "static": false
   },
   "symbols": {
