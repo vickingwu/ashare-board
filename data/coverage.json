@@ -1,7 +1,7 @@
 {
  "panel": "coverage",
  "title": "宽基指数覆盖范围",
- "generated": "2026-12-14T19:06:25+08:00",
+ "generated": "2026-12-15T03:45:06+08:00",
  "asOf": "2026-12-14",
  "sources": [
   "中证指数有限公司 csindex.com.cn（成分股名单）",
@@ -21,14 +21,14 @@
    "count": 5210,
    "countListed": 5210,
    "sizeUnionCount": 3800,
-   "mvTotal": 1095992.0
+   "mvTotal": 1095992.6
   },
   "indexes": [
    {
     "code": "000300",
     "name": "沪深300",
     "count": 300,
-    "mvSum": 656413.6,
+    "mvSum": 656414.2,
     "mvShare": 59.89,
     "top3": [
      {
@@ -128,7 +128,7 @@
     "code": "000985",
     "name": "中证全指",
     "count": 5210,
-    "mvSum": 1095992.0,
+    "mvSum": 1095992.6,
     "mvShare": 100.0,
     "top3": [
      {
@@ -153,7 +153,7 @@
     "code": "000510",
     "name": "中证A500",
     "count": 500,
-    "mvSum": 619469.3,
+    "mvSum": 619469.9,
     "mvShare": 56.52,
     "top3": [
      {
