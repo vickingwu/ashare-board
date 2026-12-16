@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-17T05:09:02+08:00",
+ "generated": "2026-12-17T06:23:01+08:00",
  "panels": {
   "coverage": {
    "ok": true,
    "asOf": "2026-12-16",
    "generated": "2026-12-17T05:01:28+08:00",
    "error": null,
-   "durationSec": 38.4,
+   "durationSec": 0.1,
    "static": false
   },
   "loss": {
@@ -22,7 +22,7 @@
    "asOf": "2026-11-30",
    "generated": "2026-11-30T22:05:33+08:00",
    "error": null,
-   "durationSec": 132.2,
+   "durationSec": 0.0,
    "static": false
   },
   "erp": {
@@ -30,7 +30,7 @@
    "asOf": "2026-12-16",
    "generated": "2026-12-16T18:22:46+08:00",
    "error": null,
-   "durationSec": 13.3,
+   "durationSec": 0.0,
    "static": false
   },
   "valuation": {
@@ -38,7 +38,7 @@
    "asOf": "2026-12-16",
    "generated": "2026-12-17T05:07:20+08:00",
    "error": null,
-   "durationSec": 13.9,
+   "durationSec": 0.0,
    "static": false
   },
   "widebase": {
@@ -54,7 +54,7 @@
    "asOf": "2026-12-16",
    "generated": "2026-12-16T22:39:16+08:00",
    "error": null,
-   "durationSec": 3.4,
+   "durationSec": 0.2,
    "static": false
   },
   "swheat": {
@@ -62,7 +62,7 @@
    "asOf": "2026-12-16",
    "generated": "2026-12-16T22:39:17+08:00",
    "error": null,
-   "durationSec": 0.6,
+   "durationSec": 0.3,
    "static": false
   },
   "turnover": {
@@ -74,11 +74,11 @@
    "static": false
   },
   "feargreed": {
-   "ok": false,
-   "asOf": "2026-12-15",
-   "generated": "2026-12-16T22:39:10+08:00",
-   "error": "PanelError: 重试 5 次仍失败 (ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))) https://query.sse.com.cn/marketdata/tradedata/queryMargin.do?isPagination=true&t",
-   "durationSec": 33.9,
+   "ok": true,
+   "asOf": "2026-12-16",
+   "generated": "2026-12-17T06:23:00+08:00",
+   "error": null,
+   "durationSec": 1.7,
    "static": false
   },
   "trend": {
@@ -102,7 +102,7 @@
    "asOf": "2026-12-16",
    "generated": "2026-12-17T05:04:53+08:00",
    "error": null,
-   "durationSec": 59.5,
+   "durationSec": 0.1,
    "static": false
   },
   "fundroll": {
@@ -110,7 +110,7 @@
    "asOf": "2026-12-15",
    "generated": "2026-12-16T18:31:43+08:00",
    "error": null,
-   "durationSec": 60.5,
+   "durationSec": 0.1,
    "static": false
   },
   "investors": {
@@ -118,7 +118,7 @@
    "asOf": "2026-12-15",
    "generated": "2026-12-16T22:39:16+08:00",
    "error": null,
-   "durationSec": 7.8,
+   "durationSec": 0.0,
    "static": false
   },
   "symbols": {
