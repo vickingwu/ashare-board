@@ -1,8 +1,8 @@
 {
  "panel": "valuation",
  "title": "主要宽基指数估值分位",
- "generated": "2026-12-16T01:11:00+08:00",
- "asOf": "2026-12-15",
+ "generated": "2026-12-16T19:05:07+08:00",
+ "asOf": "2026-12-16",
  "sources": [
   "乐咕乐股 legulegu.com（指数整体法滚动市盈率，月度）",
   "中证指数有限公司 csindex.com.cn（指数日行情 peg 字段）"
@@ -18,8 +18,8 @@
  "data": {
   "indexes": [
    {
-    "peNow": 12.72,
-    "peDate": "2026-12-15",
+    "peNow": 12.71,
+    "peDate": "2026-12-16",
     "sampleStart": "2005-04-29",
     "sampleEnd": "2026-11-30",
     "nMonths": 260,
@@ -563,14 +563,14 @@
     "fallback": false
    },
    {
-    "peNow": 21.72,
-    "peDate": "2026-12-15",
+    "peNow": 21.7,
+    "peDate": "2026-12-16",
     "sampleStart": "2007-01-31",
     "sampleEnd": "2026-11-30",
     "nMonths": 239,
-    "pctAll": 33.5,
-    "pct10y": 59.2,
-    "pct5y": 68.3,
+    "pctAll": 33.1,
+    "pct10y": 58.3,
+    "pct5y": 66.7,
     "min": 14.29,
     "max": 64.53,
     "median": 24.89,
@@ -1066,14 +1066,14 @@
     "fallback": false
    },
    {
-    "peNow": 24.29,
-    "peDate": "2026-12-15",
+    "peNow": 24.25,
+    "peDate": "2026-12-16",
     "sampleStart": "2014-10-31",
     "sampleEnd": "2026-11-30",
     "nMonths": 146,
-    "pctAll": 31.5,
-    "pct10y": 38.3,
-    "pct5y": 50.0,
+    "pctAll": 30.8,
+    "pct10y": 37.5,
+    "pct5y": 48.3,
     "min": 17.62,
     "max": 99.36,
     "median": 27.98,
@@ -1383,8 +1383,8 @@
     "fallback": false
    },
    {
-    "peNow": 13.72,
-    "peDate": "2026-12-15",
+    "peNow": 13.71,
+    "peDate": "2026-12-16",
     "sampleStart": "2007-01-31",
     "sampleEnd": "2026-11-30",
     "nMonths": 239,
@@ -1886,8 +1886,8 @@
     "fallback": false
    },
    {
-    "peNow": 11.78,
-    "peDate": "2026-12-15",
+    "peNow": 11.79,
+    "peDate": "2026-12-16",
     "sampleStart": "2005-01-31",
     "sampleEnd": "2026-11-30",
     "nMonths": 263,
@@ -2824,14 +2824,14 @@
     "fallback": false
    },
    {
-    "peNow": 33.55,
-    "peDate": "2026-12-15",
+    "peNow": 33.44,
+    "peDate": "2026-12-16",
     "sampleStart": "2020-07-31",
     "sampleEnd": "2026-11-30",
     "nMonths": 77,
-    "pctAll": 19.5,
+    "pctAll": 18.2,
     "pct10y": null,
-    "pct5y": 25.0,
+    "pct5y": 23.3,
     "min": 23.71,
     "max": 104.75,
     "median": 50.06,
@@ -3003,8 +3003,8 @@
     "fallback": false
    },
    {
-    "peNow": 34.03,
-    "peDate": "2026-12-15",
+    "peNow": 33.83,
+    "peDate": "2026-12-16",
     "sampleStart": "2023-06-30",
     "sampleEnd": "2026-11-30",
     "nMonths": 42,
