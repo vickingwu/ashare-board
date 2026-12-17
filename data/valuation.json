@@ -1,8 +1,8 @@
 {
  "panel": "valuation",
  "title": "主要宽基指数估值分位",
- "generated": "2026-12-17T05:07:20+08:00",
- "asOf": "2026-12-16",
+ "generated": "2026-12-17T18:18:07+08:00",
+ "asOf": "2026-12-17",
  "sources": [
   "乐咕乐股 legulegu.com（指数整体法滚动市盈率，月度）",
   "中证指数有限公司 csindex.com.cn（指数日行情 peg 字段）"
@@ -18,8 +18,8 @@
  "data": {
   "indexes": [
    {
-    "peNow": 12.71,
-    "peDate": "2026-12-16",
+    "peNow": 12.69,
+    "peDate": "2026-12-17",
     "sampleStart": "2005-04-29",
     "sampleEnd": "2026-11-30",
     "nMonths": 260,
@@ -563,14 +563,14 @@
     "fallback": false
    },
    {
-    "peNow": 21.7,
-    "peDate": "2026-12-16",
+    "peNow": 21.6,
+    "peDate": "2026-12-17",
     "sampleStart": "2007-01-31",
     "sampleEnd": "2026-11-30",
     "nMonths": 239,
-    "pctAll": 33.1,
-    "pct10y": 58.3,
-    "pct5y": 66.7,
+    "pctAll": 32.6,
+    "pct10y": 57.5,
+    "pct5y": 65.0,
     "min": 14.29,
     "max": 64.53,
     "median": 24.89,
@@ -1066,8 +1066,8 @@
     "fallback": false
    },
    {
-    "peNow": 24.25,
-    "peDate": "2026-12-16",
+    "peNow": 24.27,
+    "peDate": "2026-12-17",
     "sampleStart": "2014-10-31",
     "sampleEnd": "2026-11-30",
     "nMonths": 146,
@@ -1383,13 +1383,13 @@
     "fallback": false
    },
    {
-    "peNow": 13.71,
-    "peDate": "2026-12-16",
+    "peNow": 13.68,
+    "peDate": "2026-12-17",
     "sampleStart": "2007-01-31",
     "sampleEnd": "2026-11-30",
     "nMonths": 239,
-    "pctAll": 52.7,
-    "pct10y": 61.7,
+    "pctAll": 51.9,
+    "pct10y": 60.8,
     "pct5y": 73.3,
     "min": 9.02,
     "max": 48.12,
@@ -1886,8 +1886,8 @@
     "fallback": false
    },
    {
-    "peNow": 11.79,
-    "peDate": "2026-12-16",
+    "peNow": 11.76,
+    "peDate": "2026-12-17",
     "sampleStart": "2005-01-31",
     "sampleEnd": "2026-11-30",
     "nMonths": 263,
