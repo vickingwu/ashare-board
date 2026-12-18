@@ -1,8 +1,8 @@
 {
  "panel": "valuation",
  "title": "主要宽基指数估值分位",
- "generated": "2026-12-18T02:00:10+08:00",
- "asOf": "2026-12-17",
+ "generated": "2026-12-18T18:09:12+08:00",
+ "asOf": "2026-12-18",
  "sources": [
   "乐咕乐股 legulegu.com（指数整体法滚动市盈率，月度）",
   "中证指数有限公司 csindex.com.cn（指数日行情 peg 字段）"
@@ -18,8 +18,8 @@
  "data": {
   "indexes": [
    {
-    "peNow": 12.69,
-    "peDate": "2026-12-17",
+    "peNow": 12.73,
+    "peDate": "2026-12-18",
     "sampleStart": "2005-04-29",
     "sampleEnd": "2026-11-30",
     "nMonths": 260,
@@ -563,14 +563,14 @@
     "fallback": false
    },
    {
-    "peNow": 21.6,
-    "peDate": "2026-12-17",
+    "peNow": 21.46,
+    "peDate": "2026-12-18",
     "sampleStart": "2007-01-31",
     "sampleEnd": "2026-11-30",
     "nMonths": 239,
-    "pctAll": 32.6,
-    "pct10y": 57.5,
-    "pct5y": 65.0,
+    "pctAll": 31.0,
+    "pct10y": 55.8,
+    "pct5y": 63.3,
     "min": 14.29,
     "max": 64.53,
     "median": 24.89,
@@ -1066,14 +1066,14 @@
     "fallback": false
    },
    {
-    "peNow": 24.27,
-    "peDate": "2026-12-17",
+    "peNow": 24.01,
+    "peDate": "2026-12-18",
     "sampleStart": "2014-10-31",
     "sampleEnd": "2026-11-30",
     "nMonths": 146,
-    "pctAll": 30.8,
-    "pct10y": 37.5,
-    "pct5y": 48.3,
+    "pctAll": 28.1,
+    "pct10y": 34.2,
+    "pct5y": 45.0,
     "min": 17.62,
     "max": 99.36,
     "median": 27.98,
@@ -1383,12 +1383,12 @@
     "fallback": false
    },
    {
-    "peNow": 13.68,
-    "peDate": "2026-12-17",
+    "peNow": 13.7,
+    "peDate": "2026-12-18",
     "sampleStart": "2007-01-31",
     "sampleEnd": "2026-11-30",
     "nMonths": 239,
-    "pctAll": 51.9,
+    "pctAll": 52.3,
     "pct10y": 60.8,
     "pct5y": 73.3,
     "min": 9.02,
@@ -1886,13 +1886,13 @@
     "fallback": false
    },
    {
-    "peNow": 11.76,
-    "peDate": "2026-12-17",
+    "peNow": 11.83,
+    "peDate": "2026-12-18",
     "sampleStart": "2005-01-31",
     "sampleEnd": "2026-11-30",
     "nMonths": 263,
-    "pctAll": 67.3,
-    "pct10y": 90.8,
+    "pctAll": 68.1,
+    "pct10y": 92.5,
     "pct5y": 98.3,
     "min": 7.01,
     "max": 47.29,
