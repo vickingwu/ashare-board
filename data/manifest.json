@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-23T03:22:09+08:00",
+ "generated": "2026-12-23T18:38:23+08:00",
  "panels": {
   "coverage": {
    "ok": true,
    "asOf": "2026-12-22",
    "generated": "2026-12-23T03:17:04+08:00",
    "error": null,
-   "durationSec": 33.8,
+   "durationSec": 0.1,
    "static": false
   },
   "loss": {
@@ -22,69 +22,69 @@
    "asOf": "2026-11-30",
    "generated": "2026-11-30T22:05:33+08:00",
    "error": null,
-   "durationSec": 131.2,
+   "durationSec": 129.4,
    "static": false
   },
   "erp": {
    "ok": true,
-   "asOf": "2026-12-22",
-   "generated": "2026-12-22T18:35:00+08:00",
+   "asOf": "2026-12-23",
+   "generated": "2026-12-23T18:34:21+08:00",
    "error": null,
-   "durationSec": 15.0,
+   "durationSec": 14.0,
    "static": false
   },
   "valuation": {
    "ok": true,
-   "asOf": "2026-12-22",
-   "generated": "2026-12-23T03:22:08+08:00",
+   "asOf": "2026-12-23",
+   "generated": "2026-12-23T18:38:23+08:00",
    "error": null,
-   "durationSec": 16.8,
+   "durationSec": 14.5,
    "static": false
   },
   "widebase": {
    "ok": true,
-   "asOf": "2026-12-22",
-   "generated": "2026-12-23T03:22:09+08:00",
+   "asOf": "2026-12-23",
+   "generated": "2026-12-23T18:38:23+08:00",
    "error": null,
    "durationSec": 0.1,
    "static": false
   },
   "indheat": {
    "ok": true,
-   "asOf": "2026-12-22",
-   "generated": "2026-12-23T03:21:50+08:00",
+   "asOf": "2026-12-23",
+   "generated": "2026-12-23T18:38:07+08:00",
    "error": null,
-   "durationSec": 6.0,
+   "durationSec": 7.6,
    "static": false
   },
   "swheat": {
    "ok": true,
-   "asOf": "2026-12-22",
-   "generated": "2026-12-23T03:21:51+08:00",
+   "asOf": "2026-12-23",
+   "generated": "2026-12-23T18:38:08+08:00",
    "error": null,
-   "durationSec": 0.8,
+   "durationSec": 0.9,
    "static": false
   },
   "turnover": {
    "ok": true,
-   "asOf": "2026-12-22",
-   "generated": "2026-12-23T03:21:52+08:00",
+   "asOf": "2026-12-23",
+   "generated": "2026-12-23T18:38:09+08:00",
    "error": null,
    "durationSec": 0.1,
    "static": false
   },
   "feargreed": {
    "ok": true,
-   "asOf": "2026-12-22",
-   "generated": "2026-12-23T03:20:43+08:00",
+   "asOf": "2026-12-23",
+   "generated": "2026-12-23T18:36:56+08:00",
    "error": null,
-   "durationSec": 12.1,
+   "durationSec": 95.6,
    "static": false
   },
   "trend": {
    "ok": true,
-   "asOf": "2026-12-22",
-   "generated": "2026-12-23T03:21:52+08:00",
+   "asOf": "2026-12-23",
+   "generated": "2026-12-23T18:38:09+08:00",
    "error": null,
    "durationSec": 0.4,
    "static": false
@@ -99,34 +99,34 @@
   },
   "factors": {
    "ok": true,
-   "asOf": "2026-12-22",
-   "generated": "2026-12-23T03:20:31+08:00",
+   "asOf": "2026-12-23",
+   "generated": "2026-12-23T18:35:20+08:00",
    "error": null,
-   "durationSec": 60.5,
+   "durationSec": 59.6,
    "static": false
   },
   "fundroll": {
    "ok": true,
-   "asOf": "2026-12-21",
-   "generated": "2026-12-22T18:44:36+08:00",
+   "asOf": "2026-12-22",
+   "generated": "2026-12-23T18:37:59+08:00",
    "error": null,
-   "durationSec": 61.5,
+   "durationSec": 63.3,
    "static": false
   },
   "investors": {
    "ok": true,
-   "asOf": "2026-12-21",
-   "generated": "2026-12-23T03:21:50+08:00",
+   "asOf": "2026-12-22",
+   "generated": "2026-12-23T18:38:07+08:00",
    "error": null,
-   "durationSec": 0.0,
+   "durationSec": 0.3,
    "static": false
   },
   "symbols": {
    "ok": true,
-   "asOf": "2026-12-22",
-   "generated": "2026-12-22T19:06:43+08:00",
+   "asOf": "2026-12-23",
+   "generated": "2026-12-23T18:38:08+08:00",
    "error": null,
-   "durationSec": 0.0,
+   "durationSec": 0.1,
    "static": true
   }
  }
