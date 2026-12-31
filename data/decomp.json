@@ -1,7 +1,7 @@
 {
  "panel": "decomp",
  "title": "指数收益来源拆解",
- "generated": "2026-12-31T19:21:30+08:00",
+ "generated": "2027-01-01T03:51:09+08:00",
  "asOf": "2026-12-31",
  "sources": [
   "中证指数有限公司 csindex.com.cn（价格指数与全收益指数日行情）",
@@ -774,27 +774,27 @@
    },
    {
     "startDate": "2007-01-31",
-    "endDate": "2026-11-30",
-    "months": 239,
-    "years": 19.83,
+    "endDate": "2026-12-31",
+    "months": 240,
+    "years": 19.92,
     "priceStart": 2309.14,
-    "priceEnd": 4531.11,
+    "priceEnd": 4403.66,
     "trStart": 2392.22,
-    "trEnd": 6613.25,
+    "trEnd": 6435.14,
     "peStart": 35.36,
-    "peEnd": 14.01,
-    "totalReturn": 176.4482,
-    "priceReturn": 96.225,
-    "dividend": 80.2232,
-    "earnings": 156.604,
-    "valuation": -60.379,
-    "cagrTotal": 5.26,
-    "cagrPrice": 3.46,
+    "peEnd": 13.88,
+    "totalReturn": 169.0029,
+    "priceReturn": 90.7056,
+    "dividend": 78.2972,
+    "earnings": 151.4523,
+    "valuation": -60.7466,
+    "cagrTotal": 5.09,
+    "cagrPrice": 3.29,
     "perYear": {
-     "totalReturn": 8.9,
-     "dividend": 4.05,
-     "earnings": 7.9,
-     "valuation": -3.04
+     "totalReturn": 8.49,
+     "dividend": 3.93,
+     "earnings": 7.6,
+     "valuation": -3.05
     },
     "byYear": [
      {
@@ -1028,14 +1028,14 @@
      {
       "year": 2026,
       "from": "2025-12-31",
-      "to": "2026-11-30",
-      "partial": true,
-      "totalReturn": -9.6146,
-      "dividend": 1.6996,
-      "earnings": -6.8152,
-      "valuation": -4.499,
+      "to": "2026-12-31",
+      "partial": false,
+      "totalReturn": -12.0488,
+      "dividend": 1.7599,
+      "earnings": -8.4236,
+      "valuation": -5.3851,
       "peFrom": 14.67,
-      "peTo": 14.01
+      "peTo": 13.88
      }
     ],
     "code": "000906",
